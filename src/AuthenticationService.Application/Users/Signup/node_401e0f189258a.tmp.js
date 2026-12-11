@@ -1,1 +1,0 @@
-_logger.LogInformation("Starting signup for username {Username}", request.Username);
