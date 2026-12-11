@@ -50,7 +50,7 @@ The service follows **Clean Architecture** principles with clear separation of c
 ```
 ┌─────────────────────────────────────────┐
 │      AuthenticationService.API          │
-│         (Controllers, Middleware)        │
+│         (Controllers, Middleware)       │
 ├─────────────────────────────────────────┤
 │    AuthenticationService.Application    │
 │    (Use Cases, Business Logic)          │
