@@ -1,0 +1,2 @@
+api: http://localhost:8080
+kibana: http://{minikube-ip}:31332 - http://192.168.49.2:31332/
